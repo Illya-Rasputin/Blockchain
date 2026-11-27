@@ -1,0 +1,12 @@
+{
+  "name": "hardhat",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.2.3",
+    "@types/node": "^22.20.7",
+    "ethers": "^6.17.0",
+    "hardhat": "^3.23.0",
+    "typescript": "~6.0.3"
+  }
+}
